@@ -35,8 +35,7 @@ result = partial(compute, operation="min")
 result = partial(result, 4, 8, 5)
 result = partial(result, 1)
 
-print(result(2))  # Should print 1
-
+print(result(2))  
 ```
 
 The result is 1, which is the minimum value after all arguments are provided as though called at once: compute(4, 8, 5, 1, 2, operation="min").
@@ -60,6 +59,7 @@ def partial(func, *args, **kwargs):
         return func(*args, *more_args, **merged_kwargs)
 
     return wrapper
+```
 
 The function partial takes a function func and an arbitrary number of positional and keyword arguments. It returns a new function wrapper that takes any remaining arguments and merges them with the previously provided arguments. When the wrapper is called, it invokes func with all the accumulated arguments and keyword arguments, effectively allowing for partial application of the original function.
 
