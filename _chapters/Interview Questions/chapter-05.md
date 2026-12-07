@@ -170,6 +170,7 @@ Answer: Allocated on the heap and the memory is not freed until it is explicitly
 ## Question 6: Copies of a static member
 
 **How many copies of a class static member are shared between objects of the class?**
+
 -(A) A copy of the static member is shared by all objects of... (the class)
 -(B) A copy is created only when at least one object is creat... (created)
 -(C) A copy of the static member is created for each instantia... (instantiation)
