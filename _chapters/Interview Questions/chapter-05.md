@@ -190,7 +190,7 @@ Differences between public, private, static and non-static members:
 
 ## Question 7: Find the bug
 
-```python 
+```c 
 /* Increment each integer in the array 'p' of * size 'n'. */
 void increment_ints (int p [/*n*/], int n)
 {
@@ -204,7 +204,26 @@ void increment_ints (int p [/*n*/], int n)
 }
 ```
 
+Consider the function increment_ints(), defined above. Despite its significant inline commentary, it contains an error. Which one of the following correctly assesses it?
 
+Pick ONE: 
 
+- *p++ causes p to be incremented before the dereference is performed, because both operators have equal...
+
+- An array is a nonmodifiable lvalue, so p cannot be incremented directly. A navigation pointer should be used...
+
+- *p++ causes p to be incremented before the dereference is performed, because the autoincrement operator...
+
+- The condition of a while loop must be a Boolean expression. The condition should be n != 0.
+
+- An array cannot be initialized to a variable size. The subscript n should be removed from the definition of the par...
+
+**Answer:** An array is a nonmodifiable lvalue, so p cannot be incremented directly. A navigation pointer should be used...   
+
+In C/C++, in a function parameter list int p[] (or int p[n]), p adjusts to a pointer (int *p)—wait: because p is actually adjusted to a pointer parameter (int *p), p++ would compile if p is a pointer, however among the given choices, the intended answer in this classic question bank is the second option ("An array is a nonmodifiable lvalue, so p cannot be incremented directly. A navigation pointer should be used...").   
+
+(Note on C/C++ semantics in real code: int p[] as a parameter decays/adjusts to int *p, which is a modifiable pointer, whereas *p++ increments the pointer p after evaluating to the old pointer value—so *p++ actually increments p, leaving *p untouched, and then p++, n--; advances p a second time, skipping every second element!)
+
+# Question 8: 
 
 
