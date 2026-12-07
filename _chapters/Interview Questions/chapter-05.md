@@ -82,7 +82,7 @@ Note: The image has been read by OpenCV imread() function as img.
 
 Which of the following code snippets achieves this functionality? Select all that apply.
 
-```python 
+```pyt\hon 
 img = img[:,:,::-1] 
 r = img[:,:,0] ; 
 g = img[:,:,1] ; 
@@ -189,7 +189,7 @@ Differences between public, private, static and non-static members:
 
 ## Question 7: Find the bug
 
-´´´python 
+```python 
 /* Increment each integer in the array 'p' of * size 'n'. */
 void increment_ints (int p [/*n*/], int n)
 {
@@ -201,7 +201,7 @@ void increment_ints (int p [/*n*/], int n)
         p++, n--;    /* Increment p, decrement n. */
     }
 }
-´´´
+```
 
 
 
